@@ -2,4 +2,4 @@
 
 ## FAQ
 
-* [[Making mChat work with non prosilver-based style|non-prosilver-style]]
+* [[Making mChat work with non prosilver-based style]]
